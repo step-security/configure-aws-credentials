@@ -1,4 +1,5 @@
 name: '"Configure AWS Credentials" Action for GitHub Actions'
+author: step-security
 description: Configures AWS credentials for use in subsequent steps in a GitHub Action workflow
 runs:
   using: node24
